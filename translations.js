@@ -18,7 +18,7 @@ const translations = {
 
   // Hero Section
   "hero_h1": {
-    "alanian": "EVERY DAY IS <span>VALENTINE'S DAY</span>",
+    "alanian": "EVERY DAY IS <span>VALENTINA'S DAY</span>",
     "gallic": "CHAQUE JOUR EST <span>LA SAINT-VALENTIN</span>",
     "alcamerian": "CADA DÍA ES <span>EL DÍA DE SAN VALENTÍN</span>"
   },
@@ -111,9 +111,9 @@ const translations = {
 
   // Footer
   "footer_text": {
-    "alanian": "&copy; 2064 VALENTINE MAGRES. SOCIAL DEMOCRATIC ALLIANCE.",
-    "gallic": "&copy; 2064 VALENTINE MAGRES. ALLIANCE SOCIALE-DÉMOCRATE.",
-    "alcamerian": "&copy; 2064 VALENTINE MAGRES. ALIANZA SOCIALDEMÓCRATA."
+    "alanian": "&copy; 2064 VALENTINA MAGRES. SOCIAL DEMOCRATIC ALLIANCE.",
+    "gallic": "&copy; 2064 VALENTINA MAGRES. ALLIANCE SOCIALE-DÉMOCRATE.",
+    "alcamerian": "&copy; 2064 VALENTINA MAGRES. ALIANZA SOCIALDEMÓCRATA."
   },
 
   // Event: Housing
@@ -170,8 +170,8 @@ const translations = {
     "alcamerian": "“Conciudadanos de Caprica, nuestros respetados miembros del servicio. Vine aquí para conectarme mejor con los miembros del servicio de nuestras fuerzas armadas. Creo que el contacto directo es mejor que hablar frente a oficiales. Mi mensaje es simple en los asuntos del ejército. El presupuesto militar desproporcionado es un hecho que plaga nuestra economía. Sin embargo, el soldado raso no ve nada de ese aumento de presupuesto. Un pequeño porcentaje de aumento en el presupuesto total generalmente significa un gran salto en el presupuesto militar. Este dinero nunca aparece en los cuarteles ni en la cantina. Solo termina en los bolsillos de los fabricantes de armas.<br><br>Mi objetivo es finalmente comenzar a dar el dinero que gastamos en el ejército a quienes mantienen la defensa de nuestro país: el soldado raso. Mi plan es lanzar un programa piloto para exigir que un cierto porcentaje del presupuesto militar se destine a mejorar la calidad de vida de las fuerzas armadas de Caprica. Esto incluye la renovación de cuarteles, la ampliación de opciones de comidas en la cantina y un aumento de salarios para los soldados y otros militares nuevos y en servicio. Todo esto para dar paso a un programa de seguimiento destinado a ofrecer a nuestros ex militares un camino para reintegrarse a la sociedad civil.<br><br>Esto incluye un subsidio de vivienda para ex miembros del servicio, oportunidades de educación gratuita y empleo rotativo en diferentes partes de las fuerzas armadas. Si alguien no puede ser empleado en su función actual, encontrará algo más para permanecer en el sistema. Mi objetivo con estas políticas es mostrar un camino claro para aquellos que desean dejar el servicio activo y regresar a la vida civil. Estar en las fuerzas armadas es una oportunidad para quienes desean servir. No debe ser un compromiso de por vida.<br><br>De acuerdo con las peticiones de los oficiales y mis opiniones morales personales, no les instaré a todos sobre por quién votar. Los miembros del servicio también tienen derecho a votar en las próximas elecciones. Me gustaría instar a todos a que pidan a sus superiores un día libre para votar. En preparación, me gustaría instar a todos a estudiar los materiales de los partidos que participan en las elecciones.<br><br>¡Quisiera agradecerles a todos por asistir a este mitin y les deseo a todos un gran día!”"
   },
   "em_p2": {
-    "alanian": "<em>As the 30 minute time limit reached its end, Valentine and her staff were told to leave the premises as soon as possible. She obeyed and after her materials were packed up, left with the next train back to Montiablo to the local party HQ to thank her staff for their hard work.</em>",
-    "gallic": "<em>Alors que la limite de 30 minutes touchait à sa fin, Valentine et son équipe ont été invités à quitter les lieux dès que possible. Elle a obéi et, après avoir emballé ses affaires, est repartie par le prochain train vers Montiablo, au siège local du parti, pour remercier son équipe de son travail acharné.</em>",
-    "alcamerian": "<em>Al llegar al final del límite de 30 minutos, se les dijo a Valentine y a su personal que abandonaran las instalaciones lo antes posible. Ella obedeció y, después de empacar sus materiales, tomó el siguiente tren de regreso a Montiablo hacia la sede local del partido para agradecer a su personal por su arduo trabajo.</em>"
+    "alanian": "<em>As the 30 minute time limit reached its end, Valentina and her staff were told to leave the premises as soon as possible. She obeyed and after her materials were packed up, left with the next train back to Montiablo to the local party HQ to thank her staff for their hard work.</em>",
+    "gallic": "<em>Alors que la limite de 30 minutes touchait à sa fin, Valentina et son équipe ont été invités à quitter les lieux dès que possible. Elle a obéi et, après avoir emballé ses affaires, est repartie par le prochain train vers Montiablo, au siège local du parti, pour remercier son équipe de son travail acharné.</em>",
+    "alcamerian": "<em>Al llegar al final del límite de 30 minutos, se les dijo a Valentina y a su personal que abandonaran las instalaciones lo antes posible. Ella obedeció y, después de empacar sus materiales, tomó el siguiente tren de regreso a Montiablo hacia la sede local del partido para agradecer a su personal por su arduo trabajo.</em>"
   }
 };
