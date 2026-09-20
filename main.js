@@ -1,5 +1,4 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const themeToggle = document.getElementById('theme-toggle');
   const langSelect = document.getElementById('language-select');
   
   const themeToggle = document.getElementById('theme-toggle');
