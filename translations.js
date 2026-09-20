@@ -60,14 +60,14 @@ const translations = {
     "alcamerian": "Nuestras principales ciudades se asfixian por atascos que causan retrasos frustrantes para los trabajadores y las mercancías. Proponemos una modernización masiva de nuestra flota de transporte. Invirtiendo en autobuses eléctricos y expandiendo el metro hasta las afueras de Montiablo, podremos mover a las personas de forma más rápida y segura. Este programa piloto demostrará que una inversión agresiva en infraestructura pública es la única manera de enfrentar los retos del futuro."
   },
   "platform_3_title": {
-    "alanian": "PUTTING THE SOLDIER FIRST",
-    "gallic": "DONNER LA PRIORITÉ AU SOLDAT",
-    "alcamerian": "PRIORIZAR AL SOLDADO"
+    "alanian": "ENVIRONMENTAL ACCOUNTABILITY",
+    "gallic": "RESPONSABILITÉ ENVIRONNEMENTALE",
+    "alcamerian": "RESPONSABILIDAD AMBIENTAL"
   },
   "platform_3_p": {
-    "alanian": "The ballooning military budget is draining our economy while padding the pockets of weapon manufacturers. The common soldier sees none of this wealth. We will demand a mandated percentage of the budget go directly to improving the quality of living in the barracks and canteens. Furthermore, military service is an opportunity for those who wish to serve. It must never be a trap. We will establish clear, robust pathways for veterans to reintegrate into civilian society.",
-    "gallic": "L'explosion du budget militaire draine notre économie tout en remplissant les poches des fabricants d'armes. Le soldat ordinaire ne voit rien de cette richesse. Nous exigerons qu'un pourcentage obligatoire du budget aille directement à l'amélioration de la qualité de vie dans les casernes et les cantines. De plus, le service militaire est une opportunité pour ceux qui souhaitent servir. Il ne doit jamais être un piège. Nous établirons des voies claires et solides pour permettre aux vétérans de se réinsérer dans la société civile.",
-    "alcamerian": "El desproporcionado presupuesto militar agota nuestra economía mientras llena los bolsillos de los fabricantes de armas. El soldado raso no ve nada de esta riqueza. Exigiremos que un porcentaje obligatorio del presupuesto se destine directamente a mejorar la calidad de vida en los cuarteles y comedores. Además, el servicio militar es una oportunidad para quienes desean servir. Nunca debe ser una trampa. Estableceremos vías claras y sólidas para que los veteranos se reintegren a la sociedad civil."
+    "alanian": "Caprica has recently suffered through severe water crises, droughts, and wildfires. This is a failure of both ecological stewardship and government communication. We advocate for a robust environmental governance framework that ensures clear communication between federal and state levels. We will not allow bureaucratic sabotage to delay critical climate policies. It's time to protect our resources before we lose them.",
+    "gallic": "Caprica a récemment souffert de graves crises de l'eau, de sécheresses et d'incendies de forêt. C'est un échec à la fois de la gestion écologique et de la communication gouvernementale. Nous plaidons pour un cadre de gouvernance environnementale solide qui garantit une communication claire entre les niveaux fédéral et étatique. Nous ne permettrons pas que le sabotage bureaucratique retarde les politiques climatiques critiques. Il est temps de protéger nos ressources avant de les perdre.",
+    "alcamerian": "Caprica ha sufrido recientemente graves crisis de agua, sequías e incendios forestales. Esto es un fracaso tanto de la gestión ecológica como de la comunicación gubernamental. Abogamos por un marco sólido de gobernanza ambiental que garantice una comunicación clara entre los niveles federal y estatal. No permitiremos que el sabotaje burocrático retrase políticas climáticas críticas. Es hora de proteger nuestros recursos antes de perderlos."
   },
 
   // Poster Section
@@ -94,26 +94,26 @@ const translations = {
     "alcamerian": "VIVIENDA Y TRANSPORTE PÚBLICO"
   },
   "events_2_title": {
-    "alanian": "ARMY BARRACKS ADDRESS",
-    "gallic": "DISCOURS AUX CASERNES DE L'ARMÉE",
-    "alcamerian": "DISCURSO EN LOS CUARTELES"
+    "alanian": "WORKERS UNION TOWNHALL",
+    "gallic": "RÉUNION DU SYNDICAT DES TRAVAILLEURS",
+    "alcamerian": "ASAMBLEA DEL SINDICATO"
   },
   "events_2_subtitle": {
-    "alanian": "MILITARY REFORM & VETERANS",
-    "gallic": "RÉFORME MILITAIRE ET VÉTÉRANS",
-    "alcamerian": "REFORMA MILITAR Y VETERANOS"
+    "alanian": "LABOR RIGHTS & WAGES",
+    "gallic": "DROITS DU TRAVAIL ET SALAIRES",
+    "alcamerian": "DERECHOS LABORALES Y SALARIOS"
   },
   "btn_transcript": {
-    "alanian": "READ TRANSCRIPT",
-    "gallic": "LIRE LA TRANSCRIPTION",
-    "alcamerian": "LEER TRANSCRIPCIÓN"
+    "alanian": "RSVP",
+    "gallic": "RSVP",
+    "alcamerian": "RSVP"
   },
 
   // Footer
   "footer_text": {
-    "alanian": "&copy; 2064 VALENTINA MAGRES. SOCIAL DEMOCRATIC ALLIANCE.",
-    "gallic": "&copy; 2064 VALENTINA MAGRES. ALLIANCE SOCIALE-DÉMOCRATE.",
-    "alcamerian": "&copy; 2064 VALENTINA MAGRES. ALIANZA SOCIALDEMÓCRATA."
+    "alanian": "&copy; 2068 VALENTINA MAGRES. SOCIAL DEMOCRATIC ALLIANCE.",
+    "gallic": "&copy; 2068 VALENTINA MAGRES. ALLIANCE SOCIALE-DÉMOCRATE.",
+    "alcamerian": "&copy; 2068 VALENTINA MAGRES. ALIANZA SOCIALDEMÓCRATA."
   },
 
   // Event: Housing

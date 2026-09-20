@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WORKERS UNION TOWNHALL RSVP - VALENTINA 2068</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="bento-grid">
+    
+    <!-- NAVIGATION PANEL -->
+    <nav class="bento-panel panel-nav">
+      <a href="index.html" class="logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="var(--primary-color)" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="16,0 32,16 16,32 0,16" />
+          <polygon points="8,16 16,8 24,16 16,24" fill="var(--bg-dark)" />
+        </svg>
+        VALENTINA 2068
+      </a>
+      <div class="controls-group">
+        <select id="language-select" class="language-select">
+          <option value="alanian">ALANIAN</option>
+          <option value="gallic">GALLIC</option>
+          <option value="alcamerian">ALCAMERIAN</option>
+        </select>
+      </div>
+    </nav>
+
+    <!-- EVENT RSVP PANEL -->
+    <article class="bento-panel panel-article">
+      <h1 data-i18n="events_2_title" style="font-size: clamp(2rem, 5vw, 4rem); margin-bottom: 0.5rem; text-align: center;">WORKERS UNION TOWNHALL</h1>
+      <p class="event-subtitle" data-i18n="events_2_subtitle" style="text-align: center; margin-bottom: 3rem;">LABOR RIGHTS & WAGES</p>
+
+      <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+        <h3 style="margin-bottom: 1.5rem; font-size: 2rem;" data-i18n="btn_transcript">RSVP</h3>
+        <p style="margin-bottom: 3rem;">Secure your spot for the upcoming Workers Union Townhall. Space is strictly limited.</p>
+        
+        <form class="rsvp-form" id="rsvp-form">
+          <div class="rsvp-group">
+            <label class="rsvp-label">FULL NAME</label>
+            <input type="text" class="rsvp-input" required placeholder="Jane Doe">
+          </div>
+          <div class="rsvp-group">
+            <label class="rsvp-label">UNION AFFILIATION (IF ANY)</label>
+            <input type="text" class="rsvp-input" placeholder="Local 404">
+          </div>
+          <div class="rsvp-group">
+            <label class="rsvp-label">EMAIL ADDRESS</label>
+            <input type="email" class="rsvp-input" required placeholder="jane@example.com">
+          </div>
+          <button type="submit" class="btn" style="width: 100%; text-align: center; margin-top: 1rem;">CONFIRM ATTENDANCE</button>
+        </form>
+        
+        <div id="rsvp-success" class="rsvp-success">
+          <h3>ATTENDANCE CONFIRMED</h3>
+          <p>Thank you for RSVPing. We will see you on the streets of Montiablo.</p>
+        </div>
+      </div>
+      
+      <div style="text-align: center; margin-top: 4rem;">
+        <a href="index.html" class="btn" style="padding: 0.5rem 1rem; font-size: 0.9rem; border: none; text-decoration: underline;">BACK TO DASHBOARD</a>
+      </div>
+    </article>
+
+    <!-- FOOTER -->
+    <footer class="panel-footer" data-i18n="footer_text">
+      &copy; 2068 VALENTINA MAGRES. SOCIAL DEMOCRATIC ALLIANCE.
+    </footer>
+
+  </main>
+
+  <script src="translations.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

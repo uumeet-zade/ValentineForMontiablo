@@ -2,27 +2,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const themeToggle = document.getElementById('theme-toggle');
   const langSelect = document.getElementById('language-select');
   
-  // --- THEME LOGIC ---
-  const currentTheme = localStorage.getItem('theme') || 'light';
-  if (currentTheme === 'dark') {
-    document.documentElement.classList.add('dark-theme');
-    if (themeToggle) themeToggle.textContent = 'MODE: DARK';
-  } else {
-    document.documentElement.classList.remove('dark-theme');
-    if (themeToggle) themeToggle.textContent = 'MODE: LIGHT';
-  }
-
+  const themeToggle = document.getElementById('theme-toggle');
   if (themeToggle) {
-    themeToggle.addEventListener('click', () => {
-      document.documentElement.classList.toggle('dark-theme');
-      if (document.documentElement.classList.contains('dark-theme')) {
-        localStorage.setItem('theme', 'dark');
-        themeToggle.textContent = 'MODE: DARK';
-      } else {
-        localStorage.setItem('theme', 'light');
-        themeToggle.textContent = 'MODE: LIGHT';
-      }
-    });
+    themeToggle.remove();
   }
 
   // --- LANGUAGE LOGIC ---
@@ -68,4 +50,19 @@ document.addEventListener('DOMContentLoaded', () => {
   elementsToAnimate.forEach(el => {
     observer.observe(el);
   });
+
+  // --- RSVP FORM LOGIC ---
+  const rsvpForm = document.getElementById('rsvp-form');
+  const rsvpSuccess = document.getElementById('rsvp-success');
+  
+  if (rsvpForm && rsvpSuccess) {
+    rsvpForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      // Simulate form submission
+      rsvpForm.style.display = 'none';
+      rsvpSuccess.style.display = 'block';
+      // Animate success message in
+      rsvpSuccess.style.animation = 'slideIn 0.5s ease forwards';
+    });
+  }
 });

@@ -3,95 +3,87 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>VALENTINA FOR MONTIABLO</title>
+  <title>VALENTINA FOR MONTIABLO 2068 - DASHBOARD</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <nav>
-    <a href="index.html" class="logo">
-      <svg width="40" height="40" viewBox="0 0 32 32" fill="var(--primary-color)" xmlns="http://www.w3.org/2000/svg">
-        <polygon points="16,0 32,16 16,32 0,16" />
-        <polygon points="8,16 16,8 24,16 16,24" fill="var(--bg-color)" />
-      </svg>
-      VALENTINA
-    </a>
-    <div class="nav-links">
-      <a href="#platform" data-i18n="nav_platform">Platform</a>
-      <a href="#events" data-i18n="nav_events">Events</a>
-      <button id="theme-toggle" class="theme-toggle">MODE: LIGHT</button>
-      <select id="language-select" class="theme-toggle language-select">
-        <option value="alanian">ALANIAN</option>
-        <option value="gallic">GALLIC</option>
-        <option value="alcamerian">ALCAMERIAN</option>
-      </select>
-    </div>
-  </nav>
-
-  <header class="hero animate-snap">
-    <div class="hero-text">
-      <h1 data-i18n="hero_h1">EVERY DAY IS <span>VALENTINA'S DAY</span></h1>
-      <p data-i18n="hero_p">A CAMPAIGN BORN FROM THE STREETS OF MONTIABLO. WE DEMAND REAL SOLUTIONS TO THE HOUSING CRISIS, A MODERNIZED CAPRICA, AND A GOVERNMENT THAT SERVES THE WORKING CLASS INSTEAD OF CORPORATE GREED.</p>
-      <a href="#platform" class="btn" style="align-self: flex-start; margin-top: 2rem;" data-i18n="hero_btn">READ THE PLATFORM</a>
-    </div>
+  <main class="bento-grid">
     
-    <div class="hero-visuals">
-      <img src="valentine-nobg.png" alt="Valentina Magres" class="portrait-frame" style="display: block; border: var(--border-width) solid var(--border-color); background-color: var(--bg-color);">
-    </div>
-  </header>
+    <!-- NAVIGATION PANEL -->
+    <nav class="bento-panel panel-nav">
+      <a href="index.html" class="logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="var(--primary-color)" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="16,0 32,16 16,32 0,16" />
+          <polygon points="8,16 16,8 24,16 16,24" fill="var(--bg-dark)" />
+        </svg>
+        VALENTINA 2068
+      </a>
+      <div class="controls-group">
+        <select id="language-select" class="language-select">
+          <option value="alanian">ALANIAN</option>
+          <option value="gallic">GALLIC</option>
+          <option value="alcamerian">ALCAMERIAN</option>
+        </select>
+      </div>
+    </nav>
 
-  <section id="platform" class="container animate-snap">
-    <h2 data-i18n="platform_h2">OUR PLATFORM</h2>
+    <!-- HERO DASHBOARD PANEL -->
+    <header class="bento-panel panel-hero">
+      <div class="hero-text">
+        <h1 data-i18n="hero_h1">EVERY DAY IS <span>VALENTINA'S DAY</span></h1>
+        <p data-i18n="hero_p">A CAMPAIGN BORN FROM THE STREETS OF MONTIABLO. WE DEMAND REAL SOLUTIONS TO THE HOUSING CRISIS, A MODERNIZED CAPRICA, AND A GOVERNMENT THAT SERVES THE WORKING CLASS INSTEAD OF CORPORATE GREED.</p>
+      </div>
+      <div class="hero-visuals">
+        <img src="valentine-nobg.png" alt="Valentina Magres" class="portrait-frame">
+      </div>
+    </header>
+
+    <!-- PLATFORM PANELS -->
+    <article class="bento-panel panel-platform-1">
+      <h3 data-i18n="platform_1_title">RECLAIMING OUR NEIGHBORHOODS</h3>
+      <p data-i18n="platform_1_p">The rusted complexes and abandoned grass and rustlands of Montiablo have been ignored for too long. We refuse to let wealthy developers build sky-high offices over our communities. Through targeted national pilot programs, we will reinvigorate these forgotten spaces into model districts and university housing. Homelessness is a societal failure demanding structural solutions. It must never be treated as a crime to fuel the buildup of law enforcement.</p>
+    </article>
     
-    <div class="grid-section grid-3">
-      <div class="grid-cell">
-        <h3 data-i18n="platform_1_title">RECLAIMING OUR NEIGHBORHOODS</h3>
-        <p data-i18n="platform_1_p">The rusted complexes and abandoned grass and rustlands of Montiablo have been ignored for too long. We refuse to let wealthy developers build sky-high offices over our communities. Through targeted national pilot programs, we will reinvigorate these forgotten spaces into model districts and university housing. Homelessness is a societal failure demanding structural solutions. It must never be treated as a crime to fuel the buildup of law enforcement.</p>
+    <article class="bento-panel panel-platform-2">
+      <h3 data-i18n="platform_2_title">TRANSIT THAT WORKS FOR CAPRICA</h3>
+      <p data-i18n="platform_2_p">Our major cities are choking on traffic jams that cause frustrating delays for working citizens and goods alike. We propose a massive modernization of our transit fleet. By investing in electric buses and expanding the metro to the deep outskirts of Montiablo, we can move people faster and safer. This pilot program will prove that an aggressive investment in public infrastructure is the only way to meet the challenges of the future.</p>
+    </article>
+
+    <article class="bento-panel panel-platform-3">
+      <h3 data-i18n="platform_3_title">ENVIRONMENTAL ACCOUNTABILITY</h3>
+      <p data-i18n="platform_3_p">Caprica has recently suffered through severe water crises, droughts, and wildfires. This is a failure of both ecological stewardship and government communication. We advocate for a robust environmental governance framework that ensures clear communication between federal and state levels. We will not allow bureaucratic sabotage to delay critical climate policies. It's time to protect our resources before we lose them.</p>
+    </article>
+
+    <!-- EVENTS PANEL -->
+    <section class="bento-panel panel-events">
+      <h2 data-i18n="events_h2">CAMPAIGN EVENTS</h2>
+      
+      <div class="event-item">
+        <p class="event-subtitle" data-i18n="events_1_subtitle">HOUSING & PUBLIC TRANSIT</p>
+        <h3 data-i18n="events_1_title">MONTIABLO RALLY</h3>
+        <a href="event-housing.html" class="btn" data-i18n="btn_transcript">RSVP</a>
       </div>
       
-      <div class="grid-cell">
-        <h3 data-i18n="platform_2_title">TRANSIT THAT WORKS FOR CAPRICA</h3>
-        <p data-i18n="platform_2_p">Our major cities are choking on traffic jams that cause frustrating delays for working citizens and goods alike. We propose a massive modernization of our transit fleet. By investing in electric buses and expanding the metro to the deep outskirts of Montiablo, we can move people faster and safer. This pilot program will prove that an aggressive investment in public infrastructure is the only way to meet the challenges of the future.</p>
+      <div class="event-item" style="margin-top: 2rem;">
+        <p class="event-subtitle" data-i18n="events_2_subtitle">LABOR RIGHTS & WAGES</p>
+        <h3 data-i18n="events_2_title">WORKERS UNION TOWNHALL</h3>
+        <a href="event-townhall.html" class="btn" data-i18n="btn_transcript">RSVP</a>
       </div>
+    </section>
 
-      <div class="grid-cell">
-        <h3 data-i18n="platform_3_title">PUTTING THE SOLDIER FIRST</h3>
-        <p data-i18n="platform_3_p">The ballooning military budget is draining our economy while padding the pockets of weapon manufacturers. The common soldier sees none of this wealth. We will demand a mandated percentage of the budget go directly to improving the quality of living in the barracks and canteens. Furthermore, military service is an opportunity for those who wish to serve. It must never be a trap. We will establish clear, robust pathways for veterans to reintegrate into civilian society.</p>
-      </div>
+    <!-- POSTER PANEL -->
+    <div class="bento-panel panel-poster">
+      <img src="poster-2068.png" alt="Valentina Magres Campaign Poster" class="poster-frame">
     </div>
-  </section>
 
-  <section id="events" class="container animate-snap">
-    <h2 data-i18n="events_h2">CAMPAIGN EVENTS</h2>
-    <div class="grid-section grid-2">
-      <div class="grid-cell" style="display: flex; flex-direction: column; justify-content: space-between;">
-        <div>
-          <h3 class="event-title" data-i18n="events_1_title">MONTIABLO RALLY</h3>
-          <p class="event-subtitle" data-i18n="events_1_subtitle">HOUSING & PUBLIC TRANSIT</p>
-        </div>
-        <a href="event-housing.html" class="btn" data-i18n="btn_transcript">READ TRANSCRIPT</a>
-      </div>
-      <div class="grid-cell" style="display: flex; flex-direction: column; justify-content: space-between;">
-        <div>
-          <h3 class="event-title" data-i18n="events_2_title">ARMY BARRACKS ADDRESS</h3>
-          <p class="event-subtitle" data-i18n="events_2_subtitle">MILITARY REFORM & VETERANS</p>
-        </div>
-        <a href="event-military.html" class="btn" data-i18n="btn_transcript">READ TRANSCRIPT</a>
-      </div>
-    </div>
-  </section>
+    <!-- FOOTER -->
+    <footer class="panel-footer" data-i18n="footer_text">
+      &copy; 2068 VALENTINA MAGRES. SOCIAL DEMOCRATIC ALLIANCE.
+    </footer>
 
-  <section id="poster" class="container animate-snap">
-    <h2 data-i18n="poster_h2">CAMPAIGN POSTER</h2>
-    <div style="padding: 4rem; border: var(--border-width) solid var(--border-color); background-color: var(--bg-color);">
-      <img src="image.png" alt="Valentina Magres Campaign Poster" class="poster-frame" style="display: block; border: var(--border-width) solid var(--border-color);">
-    </div>
-  </section>
-
-  <footer data-i18n="footer_text">
-    &copy; 2064 VALENTINA MAGRES. SOCIAL DEMOCRATIC ALLIANCE.
-  </footer>
+  </main>
 
   <script src="translations.js"></script>
   <script src="main.js"></script>

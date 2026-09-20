@@ -1,7 +1,7 @@
-# Campaign Context: Valentine Magres 2064
+# Campaign Context: Valentine Magres 2068
 
 **Setting:** Political Government Simulator
-**Election:** 2064 Constituency Election
+**Election:** 2068 Constituency Election
 **Location:** Montiablo, Capital of Caprica
 **Candidate Name:** Valentine (Valentina) Magres
 **Party:** Social Democratic Alliance (SDA)
@@ -32,5 +32,5 @@ Valentine Magres's campaign focuses on direct aid to the working class, addressi
 
 ## Design Guidelines for Website
 *   **Primary Color:** Rose Red.
-*   **Vibe:** Premium, modern, dynamic, yet approachable and community-focused. The design should reflect the "Every Day is Valentine's Day" slogan—hopeful, welcoming, and vibrant.
+*   **Vibe:** "Sharp Glass" aesthetic. Highly premium, dynamic, and cyber-adjacent (dark radial gradients, translucent glassmorphism panels, glowing hover effects), strictly without soft corners (`border-radius: 0`). A strong departure from standard political clichés and the previous brutalist approach.
 *   **Key Assets needed:** Hero section with the slogan, a platform/policies section (Housing, Transit, Veterans), and a community/volunteer call-to-action.
